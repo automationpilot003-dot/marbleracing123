@@ -1,0 +1,6 @@
+{
+  "name": "Countryballs Marble Race 3D",
+  "description": "Infinite automatic 3D countryballs marble racing championship featuring the 15 most populous countries, procedural obstacle courses, physics-based racing, dynamic broadcast HUD, and commentary audio effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
